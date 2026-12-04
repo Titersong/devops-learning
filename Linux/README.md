@@ -15,4 +15,7 @@
 12. [Среда пользователя](12-User_environment.md)
 13. [Работа с текстом](13-Working_with_text.md)
 14. [Операции сети](14-Network_operations.md)
-15. []()
+15. [Оболочка Bash и основы скриптов](15-Bash_shell_and_scripting_basics.md)
+16. [Продвинутые возможности Bash](16-Advanced_bash_features.md)
+17. [Печать и работа с PDF](17-Printing_and_PDF.md)
+18. [Принципы локальной безопасности](18-Local_security.md)
