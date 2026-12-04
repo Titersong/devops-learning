@@ -8,8 +8,8 @@ Linux
 
 ## Пройденные разделы
 
-- [✅] Git
-- [ ] Linux
+✅ Git
+✅ Linux
 - [ ] Networking
 - [ ] Python/Go
 - [ ] Docker
