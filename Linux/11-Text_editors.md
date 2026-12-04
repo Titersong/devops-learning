@@ -161,13 +161,7 @@ Esc
 Упрощённо:
 
 ```text
-Command Mode
-   ↓ i
-Insert Mode
-   ↓ Esc
-Command Mode
-   ↓ :
-Line Mode
+Command Mode -> i -> Insert Mode  -> Esc -> Command Mode -> : -> Line Mode
 ```
 
 ## Основные команды vi
